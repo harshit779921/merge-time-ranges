@@ -1,0 +1,23 @@
+{
+  "name": "merge-time-ranges",
+  "version": "1.0.0",
+  "description": "Merge discontinuous time ranges with a maximum gap threshold.",
+  "main": "index.js",
+  "type": "commonjs",
+  "scripts": {
+    "test": "node test/test.js"
+  },
+  "keywords": [
+    "intervals",
+    "ranges",
+    "merge",
+    "time",
+    "half-open",
+    "threshold"
+  ],
+  "author": "",
+  "license": "MIT",
+  "engines": {
+    "node": ">=16"
+  }
+}
